@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+pwdlib[argon2]
+python-jose
