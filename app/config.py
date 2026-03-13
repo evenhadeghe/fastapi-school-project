@@ -1,4 +1,4 @@
-from pydantic_settings import BaseSettings, SetiingsConfigDict
+from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     app_name: str = "FastAPI School Project"
     database_url: str = "sqlite:///./school.db"
